@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: shan-ge-songbook
+    runtime: static
+    buildCommand: ""
+    staticPublishPath: .
