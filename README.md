@@ -28,9 +28,9 @@
 
 - Gemini 分析階段：拆解使用者、詞表、搜尋、創作器、提示詞複製及部署文件需求，規劃資料欄位。
 - Codex 撰寫階段：建立原生 HTML/CSS/JavaScript 網站、互動詞簿、創作配方、README 與 Render Blueprint。
-- 雲端部署階段：連結 GitHub 與 Render 後，應在繳交資訊中補上實際網址。
+- 雲端部署階段：專案已推送至 GitHub，並已在 Render Static Site 成功部署。
 
 ## 部署資料
 
-GitHub repository：部署後補上
-Render URL：部署後補上
+GitHub repository：https://github.com/pingkkk0901/hakka-songbook
+Render URL：https://hakka-songbook-pn5c.onrender.com
